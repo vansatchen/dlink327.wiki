@@ -4,7 +4,7 @@ Community: **dlink**
 
 Конфиг: **/mnt/HD/HD_a2/Nas_Prog/net-snmp/etc/snmpd.conf**
 
-Добавленные OIDs с параметрами исполнения скриптов:
+_Добавленные OIDs с параметрами исполнения скриптов:_
 * .1.3.6.1.3.35514.2.1 /usr/sbin/temperature_monitor -c 0 -- температура HDD1 по данным монитора температуры
 * .1.3.6.1.3.35515.2.1 /usr/sbin/temperature_monitor -c 1 -- температура HDD2 по данным монитора температуры
 * .1.3.6.1.3.35516.2.1 /usr/sbin/temperature_monitor -b -- температура CPU по данным монитора температуры
