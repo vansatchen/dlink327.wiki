@@ -1,3 +1,7 @@
+**5.7.2.1-3**
+
+* Remove icon from NAS web-admin
+
 **5.7.2.1-2**
 
 * Change: Added ldconfig for share libs
