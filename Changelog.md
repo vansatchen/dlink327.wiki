@@ -1,6 +1,7 @@
 **5.7.2.1-3**
 
 * Remove icon from NAS web-admin
+* Added option for pid-file in start.sh
 
 **5.7.2.1-2**
 
