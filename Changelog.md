@@ -2,6 +2,7 @@
 
 * Remove icon from NAS web-admin
 * Added option for pid-file in start.sh
+* Rename snmpd to net-snmpd
 
 **5.7.2.1-2**
 
