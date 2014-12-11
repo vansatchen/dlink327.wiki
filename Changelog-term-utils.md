@@ -1,3 +1,6 @@
+**1.3-0**
+* added showmount $ mount.nfs
+
 **1.2-1**
 * file
 * htop
