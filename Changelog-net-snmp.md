@@ -1,3 +1,8 @@
+**5.7.3-0**
+
+* Updated to 5.7.3
+* Added backup config
+
 **5.7.2.1-3**
 
 * Remove icon from NAS web-admin
