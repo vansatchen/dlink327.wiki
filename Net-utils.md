@@ -7,3 +7,4 @@
 * nethogs
 * tcpdump
 * trafshow
+* ngrep
