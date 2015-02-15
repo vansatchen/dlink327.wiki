@@ -1,3 +1,6 @@
+**1.2-0**
+* Added ngrep
+
 **1.1-0**
 * Added nethogs
 
