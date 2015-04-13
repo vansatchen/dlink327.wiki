@@ -1,3 +1,6 @@
+**1.3-1**
+* added dialog
+
 **1.3-0**
 * added showmount $ mount.nfs
 
