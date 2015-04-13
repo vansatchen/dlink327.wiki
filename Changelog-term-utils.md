@@ -1,3 +1,6 @@
+**1.3-2**
+* added clear
+
 **1.3-1**
 * added dialog
 
