@@ -1,3 +1,7 @@
+**6.0.0-5**
+* Added source volume to web
+* Some fixes for links to libs
+
 **6.0.0-4**
 * Added web-config
 
