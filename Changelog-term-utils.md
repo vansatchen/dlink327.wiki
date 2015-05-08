@@ -1,3 +1,6 @@
+**1.3-4**
+* added lshw, strace, fdupes
+
 **1.3-2**
 * added clear
 
@@ -5,7 +8,7 @@
 * added dialog
 
 **1.3-0**
-* added showmount $ mount.nfs
+* added showmount & mount.nfs
 
 **1.2-1**
 * file
