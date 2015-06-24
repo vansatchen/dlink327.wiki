@@ -1,3 +1,6 @@
+**1.3-6**
+* added pv
+
 **1.3-4**
 * added lshw, strace, fdupes
 
