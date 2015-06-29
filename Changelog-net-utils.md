@@ -1,3 +1,6 @@
+**1.2-2**
+* New icons for new fw
+
 **1.2-0**
 * Added ngrep
 
