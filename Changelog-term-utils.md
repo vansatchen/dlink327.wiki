@@ -1,3 +1,6 @@
+**1.3-7**
+* New icons for new fw
+
 **1.3-6**
 * added pv
 
