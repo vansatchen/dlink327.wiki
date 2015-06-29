@@ -1,3 +1,6 @@
+**0.19.8-4**
+* New icons for new fw
+
 **0.19.8-2**
 * Added YMPD as webui
 
