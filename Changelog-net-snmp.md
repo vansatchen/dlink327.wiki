@@ -1,3 +1,7 @@
+**5.7.3-1**
+
+* New icons for new fw
+
 **5.7.3-0**
 
 * Updated to 5.7.3
