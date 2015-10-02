@@ -1,3 +1,6 @@
+**1.3-8**
+* added mysqlcheck & mysqldump
+
 **1.3-7**
 * New icons for new fw
 
