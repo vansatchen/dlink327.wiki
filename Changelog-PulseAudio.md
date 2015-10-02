@@ -1,3 +1,6 @@
+**7.0.0-0**
+* Updated to 7.0.0
+
 **6.0.0-5**
 * Added source volume to web
 * Some fixes for links to libs
