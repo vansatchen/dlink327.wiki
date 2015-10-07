@@ -1,1 +1,1 @@
-Текущая версия: [1.1-1](http://zyyy.ru/DNS-327L%20usbserial-support%20Package%20v1.1-1_10072015)
+Текущая версия: [**1.1-1**](http://zyyy.ru/DNS-327L%20usbserial-support%20Package%20v1.1-1_10072015)
