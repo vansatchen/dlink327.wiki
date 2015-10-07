@@ -1,3 +1,6 @@
+**7.0.0-1**
+* Added support for fw 1.04 with kernel 3.2.40
+
 **7.0.0-0**
 * Updated to 7.0.0
 
