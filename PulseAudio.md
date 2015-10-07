@@ -1,1 +1,1 @@
-Текущая версия: [**7.0.0-0**](http://zyyy.ru/DNS-327L%20PulseAudio%20Package%20v7.0.0-0_09302015)
+Текущая версия: [**7.0.0-1**](http://zyyy.ru/DNS-327L%20PulseAudio%20Package%20v7.0.0-1_10072015)
