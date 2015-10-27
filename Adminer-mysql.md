@@ -1,0 +1,1 @@
+Текущая версия: [**Adminer-mysql 4.2.2-0**](http://zyyy.ru/DNS-327L%20Adminer-mysql%20Package%20v4.2.2-0_10272015)
