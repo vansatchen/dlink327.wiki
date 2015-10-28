@@ -1,4 +1,4 @@
-Текущая версия: [**1.3-9**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.3-9_10202015)
+Текущая версия: [**1.3-10**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.3-10_10282015)
 
 Состав:
 * file
@@ -14,3 +14,5 @@
 * mysqlcheck
 * mysqldump
 * tmux
+* nmon
+* saidar
