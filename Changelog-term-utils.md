@@ -1,3 +1,6 @@
+**1.3-10**
+* added nmon & saidar
+
 **1.3-9**
 * added tmux
 
