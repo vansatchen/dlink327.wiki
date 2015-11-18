@@ -1,0 +1,1 @@
+Текущая версия: [**HID-support v1.0-0**](http://zyyy.ru/DNS-327L%20HID-support%20Package%20v1.0-0_11142015)
