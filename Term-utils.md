@@ -1,4 +1,4 @@
-Текущая версия: [**1.3-10**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.3-10_10282015)
+Текущая версия: [**1.3-11**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.3-11_11202015)
 
 Состав:
 * file
@@ -16,3 +16,4 @@
 * tmux
 * nmon
 * saidar
+* ncdu
