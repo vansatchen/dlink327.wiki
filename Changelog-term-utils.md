@@ -1,3 +1,6 @@
+**1.3-11**
+* added ncdu
+
 **1.3-10**
 * added nmon & saidar
 
