@@ -1,3 +1,6 @@
+**1.3-0**
+* Added netcat
+
 **1.2-2**
 * New icons for new fw
 
