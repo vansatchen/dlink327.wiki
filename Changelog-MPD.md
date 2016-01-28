@@ -1,3 +1,6 @@
+**0.19.12-0**
+* Upgraded to actual version
+
 **0.19.8-4**
 * New icons for new fw
 
