@@ -1,3 +1,6 @@
+**1.4-0**
+* htop updated to v2.0.0
+
 **1.3-11**
 * added ncdu
 
