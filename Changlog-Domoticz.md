@@ -1,0 +1,7 @@
+**2.4522-2**
+* Support https connections on port 8443
+
+**2.4522-1**
+* Added backup & restore config
+
+**2.4522-0** Release!
