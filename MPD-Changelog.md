@@ -1,3 +1,6 @@
+**0.19.13-1**
+* Added stream audio support & fix unused links to libs
+
 **0.19.13-0**
 * Upgraded to actual version
 
