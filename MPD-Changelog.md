@@ -1,3 +1,6 @@
+**0.19.17-0**
+* Upgraded to actual version 0.19.17
+
 **0.19.15-0**
 * Upgraded to actual version 0.19.15
 
