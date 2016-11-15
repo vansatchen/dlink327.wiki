@@ -1,3 +1,6 @@
+**0.19.19-1**
+* Plugins http-stream & shout-stream included
+
 **0.19.19-0**
 * Upgraded to actual version 0.19.19
 
