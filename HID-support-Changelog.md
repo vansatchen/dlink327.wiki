@@ -1,3 +1,6 @@
+**1.0-4**
+* added support for Samsung remotes.
+
 **1.0-2**
 * backup configs at remove, resumption backup config at install.
 
