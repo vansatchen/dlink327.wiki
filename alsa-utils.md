@@ -1,1 +1,1 @@
-Текущая версия: [**1.1.1-0**](http://zyyy.ru/DNS-327L%20alsa-utils%20Package%20v1.1.1-0_04072016)
+Текущая версия: [**1.1.3-0**](http://zyyy.ru/DNS-327L%20alsa-utils%20Package%20v1.1.3-0_12232016)
