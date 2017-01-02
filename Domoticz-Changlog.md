@@ -1,3 +1,6 @@
+**3.6216-0** 
+* Upgraded to actual version
+
 **2.4522-2**
 * Support https connections on port 8443
 
