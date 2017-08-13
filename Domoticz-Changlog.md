@@ -1,3 +1,7 @@
+**3.8284-0** 
+* Upgraded to actual version
+* Added lua-interpreter for lua-scripts
+
 **3.8094-0** 
 * Upgraded to actual version
 
