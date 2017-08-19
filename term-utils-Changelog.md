@@ -1,3 +1,6 @@
+**1.5-0**
+* added tree
+
 **1.4-0**
 * htop updated to v2.0.0
 
