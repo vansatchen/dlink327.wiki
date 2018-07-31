@@ -1,4 +1,4 @@
-Текущая версия: [**1.5-0**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.5-0_08192017)
+Текущая версия: [**1.6-0**](http://zyyy.ru/DNS-327L%20term-utils%20Package%20v1.6-0_07312018)
 
 Состав:
 * file
@@ -18,3 +18,4 @@
 * saidar
 * ncdu
 * tree
+* pushbullet
