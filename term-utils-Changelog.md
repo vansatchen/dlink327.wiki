@@ -1,3 +1,6 @@
+**1.6-0**
+* added pushbullet
+
 **1.5-0**
 * added tree
 
